@@ -1,0 +1,44 @@
+{
+  "revision": "A",
+  "source_cad": "../../Framework Laptop 12 CAD.stp",
+  "coordinates": "millimetres; X is laptop left/right and Z is rear/front in the source CAD",
+  "keyboard_bay": {
+    "x_min": -134.27,
+    "x_max": 134.27,
+    "z_min": 14.74,
+    "z_max": 120.54
+  },
+  "layout": {
+    "source": "foostan/crkbd 63366fb7f51cf2a796462fdd90527e99dd126055, Corne Chocolate v4.1 centers scaled from 19.05 to 19.00 mm",
+    "pitch": 19.0,
+    "keycap_size": 15.76,
+    "mechanism_keepout": 16.6,
+    "half_splay_degrees": 1.0,
+    "center_web": 6.0,
+    "main_column_top_offsets_at_19_05_pitch": [
+      7.14375,
+      7.14375,
+      2.38125,
+      0.0,
+      2.38125,
+      4.7625
+    ],
+    "thumbs_at_19_05_pitch": [
+      {"x": 66.675, "z": 61.9125, "rotation": 0.0},
+      {"x": 87.489526, "z": 64.089177, "rotation": -11.939},
+      {"x": 109.331365, "z": 66.170213, "rotation": -23.88}
+    ]
+  },
+  "carrier": {
+    "material": "301 stainless steel, half hard (prototype recommendation only)",
+    "thickness": 0.5,
+    "corner_radius": 1.5
+  },
+  "matrix": {
+    "rows": 7,
+    "columns": 6,
+    "diode_direction": "col2row",
+    "row_signal_prefix": "KSI",
+    "column_signal_prefix": "KSO"
+  }
+}

@@ -25,6 +25,10 @@ This folder contains interface and CAD documentation to enable Mainboard re-use.
 
 This folder contains interface documentation to enable Input Cover re-use.
 
+The [Corne 42 Input Cover Rev A](CorneInputCover/README.md) directory contains a
+custom 42-key mechanical layout, carrier and flex concepts, and a generic ZMK
+configuration derived from the published system CAD and Input Cover interface.
+
 ## Display
 
 Mechanical design files and pinout of the display.

@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-143.27 5.74 286.54 123.80000000000001">
+<style>.outline{fill:#fff8d8;stroke:#444;stroke-width:.45}.row{stroke:#1677b8;stroke-width:.45;fill:none}.col{stroke:#d36b1f;stroke-width:.45;fill:none}.contact{fill:white;stroke:#222;stroke-width:.25}.diode{fill:#ddd;stroke:#222;stroke-width:.2}.label{font:2.3px sans-serif;text-anchor:middle;dominant-baseline:middle}.note{font:2.4px sans-serif}</style>
+<rect class="outline" x="-134.27" y="14.74" width="268.54" height="105.80000000000001" rx="1.5"/>
+<polyline class="row" points="-124.077,44.131 -105.080,43.799 -86.166,38.718 -67.210,36.012 -48.171,38.055 -29.133,40.098"/>
+<polyline class="row" points="-123.745,63.128 -104.748,62.796 -85.834,57.715 -66.878,55.009 -47.840,57.052 -28.801,59.095"/>
+<polyline class="row" points="-123.414,82.125 -104.417,81.793 -85.502,76.712 -66.547,74.006 -47.508,76.049 -28.470,78.092"/>
+<polyline class="row" points="29.133,40.098 48.171,38.055 67.210,36.012 86.166,38.718 105.080,43.799 124.077,44.131"/>
+<polyline class="row" points="28.801,59.095 47.840,57.052 66.878,55.009 85.834,57.715 104.748,62.796 123.745,63.128"/>
+<polyline class="row" points="28.470,78.092 47.508,76.049 66.547,74.006 85.502,76.712 104.417,81.793 123.414,82.125"/>
+<polyline class="row" points="-56.634,97.587 -35.839,99.395 -14.022,101.090 14.022,101.090 35.839,99.395 56.634,97.587"/>
+<polyline class="col" points="31.333,37.898 -121.877,41.931 31.001,56.895 -121.545,60.928 30.670,75.892 -121.214,79.925 -54.434,95.387"/>
+<polyline class="col" points="50.371,35.855 -102.880,41.599 50.040,54.852 -102.548,60.596 49.708,73.849 -102.217,79.593 -33.639,97.195"/>
+<polyline class="col" points="69.410,33.812 -83.966,36.518 69.078,52.809 -83.634,55.515 68.747,71.806 -83.302,74.512 -11.822,98.890"/>
+<polyline class="col" points="-65.010,33.812 88.366,36.518 -64.678,52.809 88.034,55.515 -64.347,71.806 87.702,74.512 16.222,98.890"/>
+<polyline class="col" points="-45.971,35.855 107.280,41.599 -45.640,54.852 106.948,60.596 -45.308,73.849 106.617,79.593 38.039,97.195"/>
+<polyline class="col" points="-26.933,37.898 126.277,41.931 -26.601,56.895 125.945,60.928 -26.270,75.892 125.614,79.925 58.834,95.387"/>
+<circle class="contact" cx="-124.07690186500803" cy="41.93057741983536" r="3.0"/>
+<rect class="diode" x="-126.077" y="45.331" width="4" height="1.7"/>
+<text class="label" x="-124.07690186500803" y="41.93057741983536">0,0</text>
+<circle class="contact" cx="-105.07979565703658" cy="41.59898169752697" r="3.0"/>
+<rect class="diode" x="-107.080" y="44.999" width="4" height="1.7"/>
+<text class="label" x="-105.07979565703658" y="41.59898169752697">0,1</text>
+<circle class="contact" cx="-86.16558837964224" cy="36.518109423225724" r="3.0"/>
+<rect class="diode" x="-88.166" y="39.918" width="4" height="1.7"/>
+<text class="label" x="-86.16558837964224" y="36.518109423225724">0,2</text>
+<circle class="contact" cx="-67.20993163695937" cy="33.81187542492091" r="3.0"/>
+<rect class="diode" x="-69.210" y="37.212" width="4" height="1.7"/>
+<text class="label" x="-67.20993163695937" y="33.81187542492091">0,3</text>
+<circle class="contact" cx="-48.171375963699376" cy="35.85491797860895" r="3.0"/>
+<rect class="diode" x="-50.171" y="39.255" width="4" height="1.7"/>
+<text class="label" x="-48.171375963699376" y="35.85491797860895">0,4</text>
+<circle class="contact" cx="-29.132820290439398" cy="37.89796053229699" r="3.0"/>
+<rect class="diode" x="-31.133" y="41.298" width="4" height="1.7"/>
+<text class="label" x="-29.132820290439398" y="37.89796053229699">0,5</text>
+<circle class="contact" cx="29.132820290439398" cy="37.89796053229699" r="3.0"/>
+<rect class="diode" x="27.133" y="41.298" width="4" height="1.7"/>
+<text class="label" x="29.132820290439398" y="37.89796053229699">3,0</text>
+<circle class="contact" cx="48.171375963699376" cy="35.85491797860895" r="3.0"/>
+<rect class="diode" x="46.171" y="39.255" width="4" height="1.7"/>
+<text class="label" x="48.171375963699376" y="35.85491797860895">3,1</text>
+<circle class="contact" cx="67.20993163695937" cy="33.81187542492091" r="3.0"/>
+<rect class="diode" x="65.210" y="37.212" width="4" height="1.7"/>
+<text class="label" x="67.20993163695937" y="33.81187542492091">3,2</text>
+<circle class="contact" cx="86.16558837964224" cy="36.518109423225724" r="3.0"/>
+<rect class="diode" x="84.166" y="39.918" width="4" height="1.7"/>
+<text class="label" x="86.16558837964224" y="36.518109423225724">3,3</text>
+<circle class="contact" cx="105.07979565703658" cy="41.59898169752697" r="3.0"/>
+<rect class="diode" x="103.080" y="44.999" width="4" height="1.7"/>
+<text class="label" x="105.07979565703658" y="41.59898169752697">3,4</text>
+<circle class="contact" cx="124.07690186500803" cy="41.93057741983536" r="3.0"/>
+<rect class="diode" x="122.077" y="45.331" width="4" height="1.7"/>
+<text class="label" x="124.07690186500803" y="41.93057741983536">3,5</text>
+<circle class="contact" cx="-123.74530614269963" cy="60.92768362780679" r="3.0"/>
+<rect class="diode" x="-125.745" y="64.328" width="4" height="1.7"/>
+<text class="label" x="-123.74530614269963" y="60.92768362780679">1,0</text>
+<circle class="contact" cx="-104.7481999347282" cy="60.59608790549841" r="3.0"/>
+<rect class="diode" x="-106.748" y="63.996" width="4" height="1.7"/>
+<text class="label" x="-104.7481999347282" y="60.59608790549841">1,1</text>
+<circle class="contact" cx="-85.83399265733385" cy="55.51521563119716" r="3.0"/>
+<rect class="diode" x="-87.834" y="58.915" width="4" height="1.7"/>
+<text class="label" x="-85.83399265733385" y="55.51521563119716">1,2</text>
+<circle class="contact" cx="-66.87833591465098" cy="52.80898163289234" r="3.0"/>
+<rect class="diode" x="-68.878" y="56.209" width="4" height="1.7"/>
+<text class="label" x="-66.87833591465098" y="52.80898163289234">1,3</text>
+<circle class="contact" cx="-47.839780241391" cy="54.85202418658039" r="3.0"/>
+<rect class="diode" x="-49.840" y="58.252" width="4" height="1.7"/>
+<text class="label" x="-47.839780241391" y="54.85202418658039">1,4</text>
+<circle class="contact" cx="-28.80122456813102" cy="56.895066740268426" r="3.0"/>
+<rect class="diode" x="-30.801" y="60.295" width="4" height="1.7"/>
+<text class="label" x="-28.80122456813102" y="56.895066740268426">1,5</text>
+<circle class="contact" cx="28.80122456813102" cy="56.895066740268426" r="3.0"/>
+<rect class="diode" x="26.801" y="60.295" width="4" height="1.7"/>
+<text class="label" x="28.80122456813102" y="56.895066740268426">4,0</text>
+<circle class="contact" cx="47.839780241391" cy="54.85202418658039" r="3.0"/>
+<rect class="diode" x="45.840" y="58.252" width="4" height="1.7"/>
+<text class="label" x="47.839780241391" y="54.85202418658039">4,1</text>
+<circle class="contact" cx="66.87833591465098" cy="52.80898163289234" r="3.0"/>
+<rect class="diode" x="64.878" y="56.209" width="4" height="1.7"/>
+<text class="label" x="66.87833591465098" y="52.80898163289234">4,2</text>
+<circle class="contact" cx="85.83399265733385" cy="55.51521563119716" r="3.0"/>
+<rect class="diode" x="83.834" y="58.915" width="4" height="1.7"/>
+<text class="label" x="85.83399265733385" y="55.51521563119716">4,3</text>
+<circle class="contact" cx="104.7481999347282" cy="60.59608790549841" r="3.0"/>
+<rect class="diode" x="102.748" y="63.996" width="4" height="1.7"/>
+<text class="label" x="104.7481999347282" y="60.59608790549841">4,4</text>
+<circle class="contact" cx="123.74530614269963" cy="60.92768362780679" r="3.0"/>
+<rect class="diode" x="121.745" y="64.328" width="4" height="1.7"/>
+<text class="label" x="123.74530614269963" y="60.92768362780679">4,5</text>
+<circle class="contact" cx="-123.41371042039124" cy="79.92478983577823" r="3.0"/>
+<rect class="diode" x="-125.414" y="83.325" width="4" height="1.7"/>
+<text class="label" x="-123.41371042039124" y="79.92478983577823">2,0</text>
+<circle class="contact" cx="-104.41660421241981" cy="79.59319411346983" r="3.0"/>
+<rect class="diode" x="-106.417" y="82.993" width="4" height="1.7"/>
+<text class="label" x="-104.41660421241981" y="79.59319411346983">2,1</text>
+<circle class="contact" cx="-85.50239693502547" cy="74.5123218391686" r="3.0"/>
+<rect class="diode" x="-87.502" y="77.912" width="4" height="1.7"/>
+<text class="label" x="-85.50239693502547" y="74.5123218391686">2,2</text>
+<circle class="contact" cx="-66.54674019234258" cy="71.80608784086378" r="3.0"/>
+<rect class="diode" x="-68.547" y="75.206" width="4" height="1.7"/>
+<text class="label" x="-66.54674019234258" y="71.80608784086378">2,3</text>
+<circle class="contact" cx="-47.508184519082604" cy="73.84913039455182" r="3.0"/>
+<rect class="diode" x="-49.508" y="77.249" width="4" height="1.7"/>
+<text class="label" x="-47.508184519082604" y="73.84913039455182">2,4</text>
+<circle class="contact" cx="-28.469628845822626" cy="75.89217294823986" r="3.0"/>
+<rect class="diode" x="-30.470" y="79.292" width="4" height="1.7"/>
+<text class="label" x="-28.469628845822626" y="75.89217294823986">2,5</text>
+<circle class="contact" cx="28.469628845822626" cy="75.89217294823986" r="3.0"/>
+<rect class="diode" x="26.470" y="79.292" width="4" height="1.7"/>
+<text class="label" x="28.469628845822626" y="75.89217294823986">5,0</text>
+<circle class="contact" cx="47.508184519082604" cy="73.84913039455182" r="3.0"/>
+<rect class="diode" x="45.508" y="77.249" width="4" height="1.7"/>
+<text class="label" x="47.508184519082604" y="73.84913039455182">5,1</text>
+<circle class="contact" cx="66.54674019234258" cy="71.80608784086378" r="3.0"/>
+<rect class="diode" x="64.547" y="75.206" width="4" height="1.7"/>
+<text class="label" x="66.54674019234258" y="71.80608784086378">5,2</text>
+<circle class="contact" cx="85.50239693502547" cy="74.5123218391686" r="3.0"/>
+<rect class="diode" x="83.502" y="77.912" width="4" height="1.7"/>
+<text class="label" x="85.50239693502547" y="74.5123218391686">5,3</text>
+<circle class="contact" cx="104.41660421241981" cy="79.59319411346983" r="3.0"/>
+<rect class="diode" x="102.417" y="82.993" width="4" height="1.7"/>
+<text class="label" x="104.41660421241981" y="79.59319411346983">5,4</text>
+<circle class="contact" cx="123.41371042039124" cy="79.92478983577823" r="3.0"/>
+<rect class="diode" x="121.414" y="83.325" width="4" height="1.7"/>
+<text class="label" x="123.41371042039124" y="79.92478983577823">5,5</text>
+<circle class="contact" cx="-56.6336924354714" cy="95.38667273967388" r="3.0"/>
+<rect class="diode" x="-58.634" y="98.787" width="4" height="1.7"/>
+<text class="label" x="-56.6336924354714" y="95.38667273967388">6,0</text>
+<circle class="contact" cx="-35.83907102483465" cy="97.19499590849131" r="3.0"/>
+<rect class="diode" x="-37.839" y="100.595" width="4" height="1.7"/>
+<text class="label" x="-35.83907102483465" y="97.19499590849131">6,1</text>
+<circle class="contact" cx="-14.021653812447127" cy="98.89006160585947" r="3.0"/>
+<rect class="diode" x="-16.022" y="102.290" width="4" height="1.7"/>
+<text class="label" x="-14.021653812447127" y="98.89006160585947">6,2</text>
+<circle class="contact" cx="14.021653812447127" cy="98.89006160585947" r="3.0"/>
+<rect class="diode" x="12.022" y="102.290" width="4" height="1.7"/>
+<text class="label" x="14.021653812447127" y="98.89006160585947">6,3</text>
+<circle class="contact" cx="35.83907102483465" cy="97.19499590849131" r="3.0"/>
+<rect class="diode" x="33.839" y="100.595" width="4" height="1.7"/>
+<text class="label" x="35.83907102483465" y="97.19499590849131">6,4</text>
+<circle class="contact" cx="56.6336924354714" cy="95.38667273967388" r="3.0"/>
+<rect class="diode" x="54.634" y="98.787" width="4" height="1.7"/>
+<text class="label" x="56.6336924354714" y="95.38667273967388">6,5</text>
+<text class="note" x="-134.27" y="11.54">Flex connectivity concept only — blue KSI rows, orange KSO columns, cathodes toward KSI</text>
+<text class="note" x="-134.27" y="125.74000000000001">No production copper routing, tail geometry, stiffener, or scissor-contact artwork is implied</text>
+</svg>
